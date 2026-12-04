@@ -4,7 +4,6 @@ Proyecto académico del curso Lenguajes Interpretados (202037696). Integra tres 
 
 ## Ejecución
 
-Requiere Python 3, sin dependencias externas. Desde la carpeta del proyecto:
 
 ```bash
 python main.py
